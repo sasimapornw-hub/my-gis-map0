@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>สถานีวิทยุในจังหวัดกรุงเทพมหานคร.kml</name>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	<Schema name="schema0" id="schema0">
+		<SimpleField type="string" name="Description"></SimpleField>
+		<SimpleField type="string" name="pdfmaps_photos"><displayName>Photos</displayName>
+</SimpleField>
+		<SimpleField type="string" name="Photo Name"></SimpleField>
+		<SimpleField type="string" name="Photo Date"></SimpleField>
+		<SimpleField type="string" name="Photo Timestamp"></SimpleField>
+		<SimpleField type="string" name="Photo Location"></SimpleField>
+		<SimpleField type="string" name="Photo Altitude"></SimpleField>
+		<SimpleField type="string" name="Photo Orientation"></SimpleField>
+		<SimpleField type="string" name="Device Type"></SimpleField>
+	</Schema>
+	<Style id="style0">
+		<IconStyle>
+			<color>7f2e80ff</color>
+			<Icon>
+				<href>http://download.avenza.com/images/pdfmaps_icons/red_pin.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff2e80ff</color>
+			<width>4</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>7f2e80ff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="style1">
+		<IconStyle>
+			<Icon>
+				<href>http://download.avenza.com/images/pdfmaps_icons/red_pin.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="style2">
+		<IconStyle>
+			<Icon>
+				<href>http://download.avenza.com/images/pdfmaps_icons/gray_pin.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Layer 1</name>
+		<styleUrl>#style0</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#schema0">
+			</SchemaData>
+		</ExtendedData>
+	</Folder>
+	<Folder>
+		<name>Layer 2</name>
+		<styleUrl>#style0</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#schema0">
+			</SchemaData>
+		</ExtendedData>
+		<Placemark>
+			<name>11AM cafe and space</name>
+			<TimeStamp><when>2025-10-26T13:10:56+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.821671,16.454365,175</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>คอฟฟี่ เด้อ หล่า สาขามหาวิทยาลัย ขอนแก่น</name>
+			<TimeStamp><when>2025-10-26T13:21:11+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.825972,16.477153,207.12879936005</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>ตะวันออกเฉียงเหนือ ORI Cafe - โอริคาเฟ่ มข. | กาแฟ ส่งฟรีใน มข.</name>
+			<TimeStamp><when>2025-10-26T13:17:33+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.826298,16.471215,194.841972800053</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>ฟาร์มสุข มาร์เก็ค คาเฟ่</name>
+			<TimeStamp><when>2025-10-26T13:14:56+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.815118,16.467473,188.230400000058</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>ร้านกาแฟทีอีเลควิว</name>
+			<TimeStamp><when>2025-10-26T13:18:33+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.820544,16.474221,200.120536959961</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Cafe de&apos; Forest (KKU)</name>
+			<TimeStamp><when>2025-10-26T13:19:29+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.818707,16.475387,199.868399999927</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>De Red Brick @KKU</name>
+			<TimeStamp><when>2025-10-26T13:22:51+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.831643,16.47741,211.759209599922</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gravity Coffee Space</name>
+			<TimeStamp><when>2025-10-26T13:22:06+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.830874,16.476486,207.788800000058</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Normal3rd Coffee KKU</name>
+			<TimeStamp><when>2025-10-26T13:13:16+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.824857,16.465103,174.065512160021</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Take-N-Wake Café</name>
+			<TimeStamp><when>2025-10-26T13:16:06+07:00</when>
+</TimeStamp>
+			<styleUrl>#style1</styleUrl>
+			<Point>
+				<coordinates>102.828386,16.468821,185.088461759824</coordinates>
+			</Point>
+		</Placemark>
+		<Folder>
+			<name>Gis</name>
+			<styleUrl>#style0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#schema0">
+				</SchemaData>
+			</ExtendedData>
+			<Placemark>
+				<name>กรมประชาสัมพันธ์ 88.00 MHz (Bangkok-A2)</name>
+				<TimeStamp><when>2025-10-26T12:45:33+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.560232,13.781956,10.5913113598535</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กรมประชาสัมพันธ์ 92.50 MHz (Bangkok-A11)</name>
+				<TimeStamp><when>2025-10-26T12:57:00+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.560232,13.781956,10.5913113598535</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กรมประชาสัมพันธ์ 97.00 MHz (Bangkok-A20)</name>
+				<TimeStamp><when>2025-10-26T13:02:36+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.560232,13.781956,10.5913113598535</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กรมประชาสัมพันธ์ 103.25 MHz (Amnat Charoen-A1)</name>
+				<TimeStamp><when>2025-10-23T10:51:35+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>104.618866,15.898703,172.303542079901</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กระทรวงศึกษาธิการ 92.00 MHz (Bangkok-A10)</name>
+				<TimeStamp><when>2025-10-26T12:56:08+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.531103,13.758782,8.682363839917249</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กองทัพบก 90.00 MHz (Bangkok-A6)</name>
+				<TimeStamp><when>2025-10-26T12:48:40+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.508707,13.768141,5.54661648000288</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กองทัพบก 91.50 MHz (Bangkok-A9)</name>
+				<TimeStamp><when>2025-10-26T12:55:20+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.526633,13.790226,11.6698083201329</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>กองทัพเรือ 88.50 MHz (Bangkok-A3)</name>
+				<TimeStamp><when>2025-10-26T12:46:35+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.480431,13.747107,5.31160000004365</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>จุฬาลงกรณ์มหาวิทยาลัย 101.50 MHz (Bangkok-A29)</name>
+				<TimeStamp><when>2025-10-26T13:07:14+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.526446,13.74205,13.8887840001264</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>บมจ. อสมท 95.00 MHz (Bangkok-A16)</name>
+				<TimeStamp><when>2025-10-26T12:59:59+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.635667,13.780812,12.3052121601076</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>บมจ. อสมท 99.00 MHz (Bangkok-A24)</name>
+				<TimeStamp><when>2025-10-26T13:06:25+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.635667,13.780812,12.3052121601076</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>บริษัท จีเอ็มเอ็ม มีเดีย จำกัด (มหาชน) 106.50 MHz (Bangkok-A39)</name>
+				<TimeStamp><when>2025-10-26T13:08:22+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.56221,13.788541,12.526588799997</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>บริษัท ลูกทุ่งเน็ตเวิร์ค 24 ชั่วโมง จำกัด 98.50 MHz (Bangkok-A23)	98.5</name>
+				<TimeStamp><when>2025-10-26T13:05:39+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.56221,13.78857,12.3269760000053</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี 89.50 MHz (Bangkok-A5)</name>
+				<TimeStamp><when>2025-10-26T12:47:23+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.562281,13.791181,11.9067614401669</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>สนง. เลขาธิการสภาผู้แทนราษฎร 87.50 MHz (Bangkok-A1)</name>
+				<TimeStamp><when>2025-10-26T12:43:26+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.539402,13.782814,1.54647488015034</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>สำนักงานตำรวจแห่งชาติ 91.00 MHz (Bangkok-A8)</name>
+				<TimeStamp><when>2025-10-26T12:53:49+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.57203,13.83816,7.82799999972895</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>สำนักงานปลัดกระทรวงกลาโหม 90.50 MHz (Bangkok-A7)</name>
+				<TimeStamp><when>2025-10-26T12:50:04+07:00</when>
+</TimeStamp>
+				<styleUrl>#style2</styleUrl>
+				<Point>
+					<coordinates>100.601032,13.689333,5.89173824006337</coordinates>
+				</Point>
+			</Placemark>
+		</Folder>
+	</Folder>
+	<Folder>
+		<name>OpenStreetMap</name>
+		<styleUrl>#style0</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#schema0">
+			</SchemaData>
+		</ExtendedData>
+	</Folder>
+</Document>
+</kml>
